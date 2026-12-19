@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <form class="form">
+
+            <h1 class="title">Contact Us</h1>
+
+            <div class="name-container">
+
+                <div class="input-group">
+                    <label class="label">First Name <span class="star">*</span></label>
+                    <input class="input" type="text" required>
+                </div>
+
+                <div class="input-group">
+                    <label class="label">Last Name <span class="star">*</span></label>
+                    <input class="input" type="text" required>
+                </div>
+
+            </div>
+
+            <div class="input-group">
+                <label class="label">Email Address <span class="star">*</span></label>
+                <input class="input" type="email" required>
+            </div>
+
+            <div class="input-group">
+
+                <label class="label">Query Type <span class="star">*</span></label>
+
+                <div class="query-container">
+
+                    <label class="query-option">
+                        <input class="radio" type="radio" name="query" required>
+                        General Enquiry
+                    </label>
+
+                    <label class="query-option">
+                        <input class="radio" type="radio" name="query">
+                        Support Request
+                    </label>
+
+                </div>
+
+            </div>
+
+            <div class="input-group">
+                <label class="label">Message <span class="star">*</span></label>
+                <textarea class="textarea" required></textarea>
+            </div>
+
+            <div class="consent-container">
+                <input class="checkbox" type="checkbox" required>
+
+                <label class="consent-text">
+                    I consent to being contacted by the team <span class="star">*</span>
+                </label>
+            </div>
+
+            <button class="submit" type="submit">Submit</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
